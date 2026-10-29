@@ -1,0 +1,19 @@
+{
+  "name": "atelier-nocturne-cafe",
+  "version": "1.0.0",
+  "description": "Atelier Nocturne — Awwwards Standard Artisan Cafe & Roastery Web Experience",
+  "scripts": {
+    "dev": "npx serve -l 3000 .",
+    "start": "npx serve -l 3000 ."
+  },
+  "keywords": [
+    "gsap",
+    "scrolltrigger",
+    "lenis",
+    "awwwards",
+    "specialty-coffee",
+    "fine-dining"
+  ],
+  "author": "Antigravity AI",
+  "license": "MIT"
+}
