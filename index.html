@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8"> <!-- Türkçe karakterlerin düzgün görünmesini sağlar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Telefon ve tablet uyumluluğu -->
+    <title>Bora Duman | Kişisel Portföy</title> <!-- Tarayıcı sekmesindeki başlık -->
+
+    <!-- Sekme ikonu (favicon) olarak klasördeki logo.png dosyasını bağladık -->
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <!-- İkonları (ev, kullanıcı, mezuniyet kepi vb.) kullanmak için Font Awesome kütüphanesi -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Kendi yazdığımız CSS dosyasını sayfaya bağlıyoruz -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========================================== -->
+    <!-- 1. BÖLÜM: ÜST MENÜ (HEADER / NAVBAR)       -->
+    <!-- ========================================== -->
+    <header class="ust-menu">
+        <!-- Sol taraftaki Logo ve İsim -->
+        <a href="#" class="logo-kismi">
+            <img src="logo.png" alt="Bora Logo" class="logo-resim">
+            Bora <span class="mavi-yazi">Duman</span>
+        </a>
+
+        <!-- Ortadaki Menü Linkleri -->
+        <ul class="link-listesi">
+            <li><a href="#" class="aktif"><i class="fa-solid fa-house"></i> Anasayfa</a></li>
+            <li><a href="#"><i class="fa-solid fa-user"></i> Hakkımda</a></li>
+            <li><a href="#"><i class="fa-solid fa-graduation-cap"></i> Eğitim</a></li>
+            <li><a href="#"><i class="fa-solid fa-star"></i> Yetenekler</a></li>
+            <li><a href="#"><i class="fa-solid fa-briefcase"></i> Projelerim</a></li>
+            <li><a href="#"><i class="fa-solid fa-trophy"></i> Sertifikalarım</a></li>
+            <li><a href="#"><i class="fa-solid fa-envelope"></i> İletişim</a></li>
+        </ul>
+
+        <!-- Sağ taraftaki İletişime Geç Butonu -->
+        <a href="#" class="iletisim-butonu">
+            <i class="fa-solid fa-paper-plane"></i> İletişime Geç <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </header>
+
+
+    <!-- ========================================== -->
+    <!-- 2. BÖLÜM: ANASAYFA İÇERİĞİ                 -->
+    <!-- ========================================== -->
+    <main class="icerik-alani">
+
+        <!-- Üst Karşılama Düzeni (Sol Yazı - Sağ Görsel) -->
+        <section class="anasayfa-duzeni">
+            <!-- Sol: Tanıtım Yazıları ve Butonlar -->
+            <div class="karsilama-metni">
+                <div class="merhaba-rozet">
+                    <span class="mavi-nokta"></span> Merhaba 👋
+                </div>
+
+                <h1 class="ana-baslik">
+                    Ben Bora <span class="duman-vurgulu">Duman</span>
+                </h1>
+
+                <h2 class="alt-baslik">Yazılım ve Teknolojiye Tutkulu Bir Öğrenciyim</h2>
+
+                <p class="aciklama-yazisi">
+                    Modern teknolojilerle kendimi geliştiriyor, güzel projeler üretmeyi <br>
+                    ve gelecekte başarılı bir yazılımcı olmayı hedefliyorum.
+                </p>
+
+                <div class="buton-yan-yana">
+                    <a href="#kartlar" class="buton-mavi">
+                        <i class="fa-solid fa-arrow-down"></i> Projelerimi İncele
+                    </a>
+
+                    <a href="#kartlar" class="buton-beyaz">
+                        <i class="fa-solid fa-user"></i> Hakkımda
+                    </a>
+                </div>
+            </div>
+
+            <!-- Sağ: Profil Fotoğrafı ve </> Kod Kutucuğu -->
+            <div class="gorsel-alani">
+                <div class="kod-etiketi">&lt;/&gt;</div>
+                <img src="ben.png" alt="Bora Duman Profil" class="profil-resmi">
+            </div>
+        </section>
+
+        <!-- Alt Kısım: 6'lı Kartlar Bölümü -->
+        <section id="kartlar" class="kesfet-bolumu">
+            <!-- Ortadaki Aşağı Ok Ayracı -->
+            <div class="ok-ayrac">
+                <div class="ince-cizgi"></div>
+                <div class="asagi-ok">
+                    <i class="fa-solid fa-angle-down"></i>
+                </div>
+                <div class="ince-cizgi"></div>
+            </div>
+
+            <!-- 6 Adet Kart -->
+            <div class="hizli-kartlar">
+                <div class="kisa-kart kart-mavi">
+                    <div class="ikon-daire daire-mavi"><i class="fa-solid fa-user"></i></div>
+                    <h3>Hakkımda</h3>
+                    <p>Kendimi daha yakından tanıyın.</p>
+                    <div class="kart-git"><i class="fa-solid fa-arrow-right"></i></div>
+                </div>
+
+                <div class="kisa-kart kart-mor">
+                    <div class="ikon-daire daire-mor"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Eğitim</h3>
+                    <p>Eğitim hayatım ve akademik geçmişim.</p>
+                    <div class="kart-git"><i class="fa-solid fa-arrow-right"></i></div>
+                </div>
+
+                <div class="kisa-kart kart-turkuaz">
+                    <div class="ikon-daire daire-turkuaz"><i class="fa-solid fa-code"></i></div>
+                    <h3>Yetenekler</h3>
+                    <p>Teknik yeteneklerim ve bildiklerim.</p>
+                    <div class="kart-git"><i class="fa-solid fa-arrow-right"></i></div>
+                </div>
+
+                <div class="kisa-kart kart-lacivert">
+                    <div class="ikon-daire daire-lacivert"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>Projelerim</h3>
+                    <p>Geliştirdiğim projeleri inceleyin.</p>
+                    <div class="kart-git"><i class="fa-solid fa-arrow-right"></i></div>
+                </div>
+
+                <div class="kisa-kart kart-mavi">
+                    <div class="ikon-daire daire-mavi"><i class="fa-solid fa-trophy"></i></div>
+                    <h3>Sertifikalarım</h3>
+                    <p>Sahip olduğum sertifikalar.</p>
+                    <div class="kart-git"><i class="fa-solid fa-arrow-right"></i></div>
+                </div>
+
+                <div class="kisa-kart kart-turkuaz">
+                    <div class="ikon-daire daire-turkuaz"><i class="fa-solid fa-envelope"></i></div>
+                    <h3>İletişim</h3>
+                    <p>Benimle iletişime geçin.</p>
+                    <div class="kart-git"><i class="fa-solid fa-arrow-right"></i></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ========================================== -->
+    <!-- 3. BÖLÜM: ALT BİLGİ (FOOTER)               -->
+    <!-- ========================================== -->
+    <footer class="alt-cubuk">
+        <!-- Sol: Sosyal Medya İkonları -->
+        <div class="sosyal-ikonlar">
+            <a href="https://github.com/Bora215" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+        <!-- Sağ: Telif Yazısı -->
+        <div class="telif-yazisi">
+            &copy; 2026 Bora Duman &nbsp;|&nbsp; Geleceği Kodluyorum <span class="telif-kod">&lt;/&gt;</span>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,445 @@
+/* ================================================= */
+/* GENEL SAYFA AYARLARI                              */
+/* ================================================= */
+* {
+    box-sizing: border-box; /* İç boşlukların (padding) kutu genişliğini bozmasını engeller */
+}
+
+body {
+    margin: 0; /* Sayfa kenarlarındaki varsayılan boşluğu sıfırlar */
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif; /* Okunaklı standart yazı tipi */
+    background-color: #f4f8ff; /* Açık buz mavisi arka plan rengi */
+    min-height: 100vh; /* Sayfanın en az ekran boyu kadar olmasını sağlar */
+    display: flex;
+    flex-direction: column; /* Üst menü, içerik ve alt çubuğu alt alta dizer */
+    color: #0b1b3d; /* Koyu lacivert genel yazı rengi */
+}
+
+
+/* ================================================= */
+/* 1. BÖLÜM: ÜST MENÜ (HEADER / NAVBAR)              */
+/* ================================================= */
+.ust-menu {
+    background-color: #ffffff; /* Beyaz menü kutusu */
+    padding: 12px 24px; /* İç boşluk */
+    margin: 20px 4%; /* Üstten ve yanlardan dış boşluk */
+    border-radius: 50px; /* Köşeleri yuvarlatır */
+    box-shadow: 0 8px 25px rgba(0, 102, 255, 0.08); /* Hafif mavi gölge */
+    border: 1px solid #e2e8f0;
+    display: flex; /* Logo, menü listesi ve butonu yan yana dizer */
+    justify-content: space-between; /* Aralarına eşit boşluk koyar */
+    align-items: center; /* Dikeyde ortalar */
+}
+
+/* Sol taraftaki Logo ve İsim */
+.logo-kismi {
+    font-size: 24px;
+    font-weight: bold;
+    color: #08183a;
+    text-decoration: none; /* Link alt çizgisini kaldırır */
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Logo resmi ile isim arasındaki boşluk */
+}
+
+.logo-resim {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+}
+
+.mavi-yazi {
+    color: #0088ff; /* Soyadı ("Duman") mavi yapar */
+}
+
+/* Ortadaki Menü Linkleri */
+.link-listesi {
+    display: flex; /* Menü elemanlarını yan yana dizer */
+    list-style-type: none; /* Madde noktalarını kaldırır */
+    margin: 0;
+    padding: 0;
+    gap: 6px;
+}
+
+.link-listesi li a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 16px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    transition: 0.3s; /* Renk değişiminin yumuşak olmasını sağlar */
+}
+
+.link-listesi li a:hover {
+    color: #0077ff;
+    background-color: #f0f6ff; /* Üzerine gelince açık mavi arka plan */
+}
+
+/* Seçili olan (Anasayfa) menü elemanı */
+.link-listesi li a.aktif {
+    background: linear-gradient(90deg, #0066ff, #00bfff); /* Maviden turkuaza renk geçişi */
+    color: #ffffff;
+}
+
+/* Sağ üstteki İletişime Geç butonu */
+.iletisim-butonu {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.iletisim-butonu:hover {
+    background-color: #0066ff; /* Üzerine gelince mavi olur */
+}
+
+
+/* ================================================= */
+/* 2. BÖLÜM: KARŞILAMA ALANI (HERO)                  */
+/* ================================================= */
+.icerik-alani {
+    padding: 10px 5% 40px 5%;
+    flex: 1; /* Alt çubuğu (footer) sayfanın en altına iter */
+}
+
+.anasayfa-duzeni {
+    display: flex; /* Sol yazı alanı ile sağ fotoğrafı yan yana koyar */
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.karsilama-metni {
+    flex: 1;
+    max-width: 620px;
+}
+
+/* "Merhaba" küçük etiket kutusu */
+.merhaba-rozet {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 8px 20px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+
+.mavi-nokta {
+    width: 10px;
+    height: 10px;
+    background-color: #1e3a8a;
+    border-radius: 50%; /* Kareyi tam daire yapar */
+}
+
+/* Büyük Başlık: Ben Bora Duman */
+.ana-baslik {
+    font-size: 64px;
+    font-weight: bold;
+    color: #08183a;
+    margin: 0;
+    line-height: 1.15;
+}
+
+.duman-vurgulu {
+    color: #0077ff; /* "Duman" soyadını mavi yapar */
+    border-bottom: 5px solid #00bfff; /* Altındaki mavi vurgu çizgisi */
+}
+
+.alt-baslik {
+    font-size: 26px;
+    font-weight: bold;
+    color: #1e293b;
+    margin-top: 22px;
+    margin-bottom: 16px;
+}
+
+.aciklama-yazisi {
+    font-size: 16px;
+    color: #475569;
+    line-height: 1.6; /* Satır aralığı */
+    margin-bottom: 30px;
+    max-width: 540px;
+}
+
+/* İki butonu yan yana dizer */
+.buton-yan-yana {
+    display: flex;
+    gap: 15px;
+}
+
+.buton-mavi {
+    background: linear-gradient(90deg, #0066ff, #00bfff);
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 6px 20px rgba(0, 153, 255, 0.3);
+    transition: 0.3s;
+}
+
+.buton-mavi:hover {
+    background: #0055d4;
+}
+
+.buton-beyaz {
+    background-color: #ffffff;
+    color: #0066ff;
+    padding: 14px 28px;
+    border: 2px solid #0088ff;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.buton-beyaz:hover {
+    background-color: #0066ff;
+    color: #ffffff;
+}
+
+/* Sağ taraftaki Profil Resmi Alanı */
+.gorsel-alani {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; /* İçindeki </> etiketini konumlandırmak için */
+}
+
+.profil-resmi {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+/* Sol üstteki mavi </> kod kutucuğu */
+.kod-etiketi {
+    position: absolute;
+    top: 30px;
+    left: 10px;
+    background-color: #1e3a8a;
+    color: #7dd3fc;
+    padding: 12px 20px;
+    border-radius: 14px;
+    font-weight: bold;
+    font-size: 24px;
+    border: 2px solid #60a5fa;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+
+
+/* ================================================= */
+/* 3. BÖLÜM: 6'LI KARTLAR BÖLÜMÜ                     */
+/* ================================================= */
+.kesfet-bolumu {
+    margin-top: 35px;
+}
+
+/* Ortadaki yuvarlak aşağı ok ve yan çizgiler */
+.ok-ayrac {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.ince-cizgi {
+    height: 2px;
+    width: 180px;
+    background-color: #bae6fd;
+}
+
+.asagi-ok {
+    color: #0066ff;
+    font-size: 18px;
+    border: 2px solid #0066ff;
+    background-color: #ffffff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 6 Kartı Yan Yana Dizen Kutu */
+.hizli-kartlar {
+    display: flex;
+    flex-wrap: wrap; /* Ekran küçülürse sığmayan kartları alt satıra indirir */
+    justify-content: center;
+    gap: 20px;
+}
+
+.kisa-kart {
+    background-color: #ffffff;
+    padding: 26px 18px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 102, 255, 0.08);
+    border-top: 4px solid #38bdf8; /* Üstteki renkli şerit */
+    width: 185px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.kisa-kart:hover {
+    transform: translateY(-6px); /* Üzerine gelince kart hafif yukarı kalkar */
+}
+
+/* Kartların üst şerit renkleri */
+.kart-mavi { border-top-color: #38bdf8; }
+.kart-mor { border-top-color: #c084fc; }
+.kart-turkuaz { border-top-color: #22d3ee; }
+.kart-lacivert { border-top-color: #818cf8; }
+
+/* Kart içindeki yuvarlak ikon kutusu */
+.ikon-daire {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.daire-mavi { background-color: #e0f2fe; color: #0284c7; }
+.daire-mor { background-color: #f3e8ff; color: #9333ea; }
+.daire-turkuaz { background-color: #cffafe; color: #0891b2; }
+.daire-lacivert { background-color: #e0e7ff; color: #4f46e5; }
+
+.kisa-kart h3 {
+    font-size: 17px;
+    color: #0b1b3d;
+    margin: 0 0 8px 0;
+}
+
+.kisa-kart p {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0 0 18px 0;
+    line-height: 1.4;
+}
+
+/* Kartın altındaki küçük sağ ok dairesi */
+.kart-git {
+    background-color: #eef4ff;
+    color: #0066ff;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    margin-top: auto; /* Oku kartın en altına hizalar */
+    transition: 0.3s;
+}
+
+.kisa-kart:hover .kart-git {
+    background-color: #0066ff;
+    color: #ffffff;
+}
+
+
+/* ================================================= */
+/* 4. BÖLÜM: ALT BİLGİ ÇUBUĞU (FOOTER)               */
+/* ================================================= */
+.alt-cubuk {
+    background: linear-gradient(90deg, #0055d4, #0a1e4a, #4f46e5);
+    color: #ffffff;
+    padding: 20px 5%;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.sosyal-ikonlar {
+    display: flex;
+    gap: 18px;
+}
+
+.sosyal-ikonlar a {
+    color: #ffffff;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.sosyal-ikonlar a:hover {
+    color: #38bdf8;
+}
+
+.telif-yazisi {
+    font-size: 14px;
+    color: #e2e8f0;
+    font-weight: bold;
+}
+
+.telif-kod {
+    color: #38bdf8;
+    margin-left: 5px;
+}
+
+
+/* ================================================= */
+/* KÜÇÜK EKRANLAR (TABLET VE TELEFON) UYUMLULUĞU     */
+/* ================================================= */
+@media (max-width: 950px) {
+    .ust-menu {
+        flex-direction: column; /* Menüyü dar ekranda alt alta dizer */
+        gap: 12px;
+        border-radius: 24px;
+    }
+
+    .link-listesi {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .anasayfa-duzeni {
+        flex-direction: column; /* Yazı ve resmi alt alta alır */
+        text-align: center;
+    }
+
+    .buton-yan-yana {
+        justify-content: center;
+    }
+
+    .ana-baslik {
+        font-size: 44px;
+    }
+}
